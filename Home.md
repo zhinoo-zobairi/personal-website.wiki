@@ -1,1 +1,1 @@
-Welcome to the personal-website wiki!
+Current Focus: Building a robust blog-like platform with Next.js & PostgreSQL.
