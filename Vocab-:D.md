@@ -23,3 +23,5 @@
 - Next.js wires this up for you automatically.
 
 - Bingo — that’s the core tension you’re feeling, and you’re right to question it. Let’s unravel this with a technical lens and zero fluff
+- Sounds innocent, but it’s hiding a ton of layered concepts. Let’s attack it step by step — starting from the metal.
+- Killer questions.
