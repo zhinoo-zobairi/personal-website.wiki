@@ -4,4 +4,7 @@
 
 * GET /api/posts → Fetch all posts
 * POST /api/posts → Create a new post
-* Example request to add a post:
+
+***
+In Next.js 13+ with the App Router, the correct file structure for API routes is:
+/app/api/endpoint-name/route.js
