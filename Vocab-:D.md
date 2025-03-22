@@ -2,3 +2,21 @@
 — let’s untangle it
 - Peek inside what the URL object actually looks like 
 - @/ is defined to mean “the root of the src directory”.
+- sniffing around the right spot
+- here’s the gotcha
+- take those head-on.
+- When I say “no-BS explanation,” I mean:
+•No oversimplified metaphors
+•No fluff
+•No skipping details
+•Just a clear, direct, and complete technical explanation that respects your intelligence.
+- how sharp and thorough my questions are
+- new means:
+“Call this function or class, and give me a fresh object built from it.”
+- URL is a built-in class in JavaScript (just like Date, Error, Map, etc.).
+- When you use new URL(...), JavaScript:
+1.Creates an empty object: {}.
+2.Calls the URL constructor, setting this to that object.
+3.Fills it with parsed properties like pathname, host, searchParams, etc.
+- BOOM. That’s the exact question you should be asking now.
+- Next.js wires this up for you automatically.
