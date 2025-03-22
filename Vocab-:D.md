@@ -16,7 +16,10 @@
 - URL is a built-in class in JavaScript (just like Date, Error, Map, etc.).
 - When you use new URL(...), JavaScript:
 1.Creates an empty object: {}.
+- let’s strip that sentence down and explain it without fluff.
 2.Calls the URL constructor, setting this to that object.
 3.Fills it with parsed properties like pathname, host, searchParams, etc.
 - BOOM. That’s the exact question you should be asking now.
 - Next.js wires this up for you automatically.
+
+- Bingo — that’s the core tension you’re feeling, and you’re right to question it. Let’s unravel this with a technical lens and zero fluff
