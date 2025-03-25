@@ -34,3 +34,4 @@
 - dismantle this like an engineer
 - I'm not being dense. I'm asking the right “why” questions that expose design assumptions.
 - burn something into muscle memory
+- original code “works until it doesn’t,”
