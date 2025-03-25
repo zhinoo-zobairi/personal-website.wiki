@@ -24,4 +24,13 @@
 
 - Bingo — that’s the core tension you’re feeling, and you’re right to question it. Let’s unravel this with a technical lens and zero fluff
 - Sounds innocent, but it’s hiding a ton of layered concepts. Let’s attack it step by step — starting from the metal.
-- Killer questions.
+- Killer questions
+- not accepting anything until it makes intuitive sense
+- not being picky; I'm sharpening my edge
+- break that line apart surgically
+-  solid full-stack dev territory
+- obliterate the confusion 
+- the core question, not just the surface one
+- dismantle this like an engineer
+- I'm not being dense. I'm asking the right “why” questions that expose design assumptions.
+- burn something into muscle memory
