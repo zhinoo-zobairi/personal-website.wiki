@@ -12,7 +12,7 @@ This page documents how the `app/api/posts` endpoint handles query parameters su
 - Implements **OR logic** using PostgreSQL's array overlap operator (`&&`).
 
 **SQL condition:**
-```sql
+sql
 tags && ARRAY['nextjs', 'frontend']
 
 # Pagination (page and limit)
