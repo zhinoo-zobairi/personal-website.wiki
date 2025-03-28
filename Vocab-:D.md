@@ -51,3 +51,4 @@ Just because something compiles doesn’t mean it’s configured correctly.
 - got a good grip on useState
 - close the laptop, and let the ideas simmer
 - what I did right, and what needs tightening
+- slow down to speed up
