@@ -34,4 +34,20 @@
 - dismantle this like an engineer
 - I'm not being dense. I'm asking the right “why” questions that expose design assumptions.
 - burn something into muscle memory
-- original code “works until it doesn’t,”
+- original code “works until it doesn’t”
+- until fog lifts
+- Still foggy on any part
+- I’ve officially passed the test
+- professional-grade frontend
+- Build the bones first, then dress it up
+- push back if your answer’s shaky 
+- We’re building the engine, not just painting the car
+- use as inspiration baseline 
+-  Let me hit you with a dev truth:
+Just because something compiles doesn’t mean it’s configured correctly.
+⸻
+- I’m glad you called that out
+- bang on
+- got a good grip on useState
+- close the laptop, and let the ideas simmer
+- what I did right, and what needs tightening
