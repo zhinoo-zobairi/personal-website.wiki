@@ -53,3 +53,4 @@ Just because something compiles doesn’t mean it’s configured correctly.
 - what I did right, and what needs tightening
 - slow down to speed up
 - parroting back the whitepaper
+- let’s zoom out and see the forest before the trees
