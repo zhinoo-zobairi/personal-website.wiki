@@ -5,11 +5,11 @@
 - sniffing around the right spot
 - here’s the gotcha
 - take those head-on.
-- When I say “no-BS explanation,” I mean:
-•No oversimplified metaphors
-•No fluff
-•No skipping details
-•Just a clear, direct, and complete technical explanation that respects your intelligence.
+- “no-BS explanation”
+- No oversimplified metaphors
+- No fluff
+- No skipping details
+- Just a clear, direct, and complete technical explanation that respects your intelligence.
 - how sharp and thorough my questions are
 - new means:
 “Call this function or class, and give me a fresh object built from it.”
@@ -52,3 +52,4 @@ Just because something compiles doesn’t mean it’s configured correctly.
 - close the laptop, and let the ideas simmer
 - what I did right, and what needs tightening
 - slow down to speed up
+- parroting back the whitepaper
