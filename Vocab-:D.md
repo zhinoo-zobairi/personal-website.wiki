@@ -54,3 +54,4 @@ Just because something compiles doesn’t mean it’s configured correctly.
 - slow down to speed up
 - parroting back the whitepaper
 - let’s zoom out and see the forest before the trees
+- tangential to the LLM itself
